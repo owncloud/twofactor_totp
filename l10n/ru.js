@@ -12,6 +12,7 @@ OC.L10N.register(
     "Time-based One-time Password" : "Одноразовый пароль на основе времени",
     "Authenticate with a TOTP app" : "Аутентифицируйтесь с помощью TOTP приложения",
     "Scan the QR code below with your TOTP app and enter the code" : "Отсканируйте QR-код ниже с помощью приложения TOTP и введите его.",
+    "Copied" : "Скопировано!",
     "Copy" : "Копировать",
     "TOTP Second-factor Auth" : "Аутентификация с помощью второго фактора TOTP"
 },
